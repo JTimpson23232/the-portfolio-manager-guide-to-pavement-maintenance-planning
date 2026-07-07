@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/the-portfolio-manager-guide-to-pavement-maintenance-planning/sitemap.xml
